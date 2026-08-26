@@ -293,6 +293,22 @@
 .sj-me-page .sj-direction { margin-top: 14px; padding: 28px 0 14px; }
 .sj-me-page .sj-direction h2 { margin-bottom: 14px; }
 .sj-me-page .sj-direction .sj-quote { margin-top: 14px; }
+.sj-me-page .sj-editing-image {
+	content: url('/edting.jpg');
+	max-width: 190px;
+	display: none;
+}
+.sj-me-page .sj-me-grid > article:nth-child(2)::after {
+	content: '';
+	display: block;
+	width: 257px;
+	height: 135px;
+	margin: 9px auto 0;
+	background: url('/edting.jpg') center / 190% 190% no-repeat;
+	border-radius: 48% 52% 43% 57% / 55% 44% 56% 45%;
+	transform: rotate(-3deg);
+	box-shadow: 0 0 0 1px var(--sj-blue);
+}
 
 @media (max-width: 680px) {
 	.sj-me-page { padding-bottom: 16px; }
@@ -306,4 +322,266 @@
 	.sj-me-grid { padding-top: 14px; }
 	.sj-me-grid article { margin-bottom: 18px; padding-top: 14px; }
 	.sj-me-page .sj-direction { margin-top: 4px; padding: 24px 0 10px; }
+}
+
+.sj-me-page .sj-skating-image {
+	content: url('/skating 2.jpeg');
+	max-width: 276px;
+	height: 129px;
+}
+.sj-me-page .sj-me-grid h3 {
+	color: var(--sj-blue);
+}
+
+/* Case competition collage: varied photo sizes with a loose, scattered composition. */
+.sj-me-page .sj-case-collage {
+	display: block;
+	height: 360px;
+	margin: 0;
+}
+.sj-me-page .sj-case-collage img {
+	position: absolute;
+	width: auto;
+	object-fit: cover;
+}
+.sj-me-page .sj-case-collage img:nth-child(4) {
+	content: url('/comp 7.jpeg');
+}
+.sj-me-page .sj-case-collage img:nth-child(1) {
+	left: 7%;
+	top: 8px;
+	width: 46%;
+	height: 190px;
+	transform: rotate(-5deg);
+}
+.sj-me-page .sj-case-collage img:nth-child(2) {
+	right: 4%;
+	top: 30px;
+	width: 32%;
+	height: 125px;
+	z-index: 2;
+	transform: rotate(6deg);
+}
+.sj-me-page .sj-case-collage img:nth-child(3) {
+	left: 0;
+	top: 185px;
+	width: 29%;
+	height: 120px;
+	transform: rotate(4deg);
+}
+.sj-me-page .sj-case-collage img:nth-child(4) {
+	left: 29%;
+	top: 165px;
+	width: 41%;
+	height: 175px;
+	transform: rotate(-3deg);
+}
+.sj-me-page .sj-case-collage img:nth-child(5) {
+	right: 0;
+	top: 180px;
+	width: 27%;
+	height: 105px;
+	transform: rotate(7deg);
+}
+.sj-me-page .sj-case-collage img:nth-child(6) {
+	left: 38%;
+	top: 8px;
+	width: 26%;
+	height: 105px;
+	display: none;
+}
+.sj-me-page .sj-case-collage::after {
+	content: '';
+	position: absolute;
+	left: 38%;
+	top: 8px;
+	width: 26%;
+	height: 105px;
+	background: url('/comp 6.jpeg') center / 150% 150% no-repeat;
+	border: 3px solid var(--sj-paper);
+	box-shadow: 0 0 0 1px var(--sj-ink);
+	border-radius: 55% 45% 48% 52% / 44% 57% 43% 56%;
+	transform: rotate(-8deg);
+}
+@media (max-width: 680px) {
+	.sj-me-page .sj-case-collage { height: 340px; }
+	.sj-me-page .sj-case-collage img:nth-child(1) { left: 5%; width: 52%; height: 155px; }
+	.sj-me-page .sj-case-collage img:nth-child(2) { right: 3%; width: 35%; height: 105px; }
+	.sj-me-page .sj-case-collage img:nth-child(3) { top: 175px; width: 31%; height: 100px; }
+	.sj-me-page .sj-case-collage img:nth-child(4) { left: 28%; top: 155px; width: 45%; height: 145px; }
+	.sj-me-page .sj-case-collage img:nth-child(5) { top: 205px; width: 28%; height: 90px; }
+	.sj-me-page .sj-case-collage img:nth-child(6) { left: 35%; top: 8px; width: 28%; height: 90px; }
+	.sj-me-page .sj-case-collage::after { left: 35%; top: 8px; width: 28%; height: 90px; }
+}
+
+/* Final consistency pass for the full What makes me, me page. */
+.sj-me-page .sj-me-case {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: minmax(0, .9fr) minmax(320px, 1.1fr);
+	column-gap: 48px;
+	row-gap: 0;
+	align-items: start;
+}
+.sj-me-page .sj-me-case > .sj-eyebrow { grid-column: 1 / -1; grid-row: 1; }
+.sj-me-page .sj-me-case > h3 {
+	grid-column: 1;
+	grid-row: 2;
+	font: 700 30px/1.1 Georgia, serif;
+	color: var(--sj-blue);
+}
+.sj-me-page .sj-me-case > h3::after { content: none; }
+.sj-me-page .sj-me-case > .sj-case-collage {
+	grid-column: 2;
+	grid-row: 2 / span 6;
+	width: 100%;
+	margin: 0;
+	align-self: start;
+}
+.sj-me-page .sj-me-case > p:not(.sj-eyebrow),
+.sj-me-page .sj-me-case > .sj-text-link { grid-column: 1; }
+.sj-me-page .sj-case-collage img[src*="comp 4"] { display: block; }
+.sj-me-page .sj-case-collage img { height: 92px; }
+
+@media (max-width: 680px) {
+	.sj-me-page .sj-me-case { display: block; }
+	.sj-me-page .sj-me-case > h3 { font-size: 28px; margin-bottom: 10px; }
+	.sj-me-page .sj-me-case > .sj-case-collage { margin: 15px 0 18px; }
+	.sj-me-page .sj-me-case > .sj-case-collage img { height: 78px; }
+}
+
+.sj-experience-images {
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+	gap: 14px;
+	max-width: 640px;
+	margin: 0 0 22px;
+	position: relative;
+}
+.sj-experience-images::before {
+	content: '';
+	position: absolute;
+	inset: -7px -8px;
+	border: 2px solid var(--sj-blue);
+	border-radius: 48% 52% 43% 57% / 55% 44% 56% 45%;
+	transform: rotate(-1deg);
+}
+.sj-experience-image {
+	width: 100%;
+	height: 185px;
+	object-fit: cover;
+	border: 3px solid var(--sj-paper);
+	box-shadow: 0 0 0 1px var(--sj-ink);
+	position: relative;
+}
+.sj-experience-image-1 {
+	border-radius: 55% 45% 48% 52% / 44% 57% 43% 56%;
+	transform: rotate(-2deg);
+}
+.sj-experience-image-2 {
+	border-radius: 45% 55% 53% 47% / 57% 43% 58% 42%;
+	transform: translateY(12px) rotate(3deg);
+}
+@media (max-width: 680px) {
+	.sj-experience-images { gap: 10px; margin-bottom: 20px; }
+	.sj-experience-image { height: 140px; }
+}
+
+.sj-experience-giga,
+.sj-experience-kat {
+	grid-template-columns: 92px minmax(0, 1fr) 250px;
+	gap: 28px;
+}
+.sj-experience-giga .sj-experience-images,
+.sj-experience-kat .sj-experience-images {
+	grid-template-columns: 1fr;
+	max-width: 250px;
+	margin: 8px 0 0;
+}
+.sj-experience-giga .sj-experience-image,
+.sj-experience-kat .sj-experience-image {
+	height: 132px;
+}
+@media (max-width: 680px) {
+	.sj-experience-giga,
+	.sj-experience-kat {
+		display: block;
+	}
+	.sj-experience-giga .sj-experience-images,
+	.sj-experience-kat .sj-experience-images {
+		max-width: none;
+		margin-top: 22px;
+	}
+	.sj-experience-giga .sj-experience-image,
+	.sj-experience-kat .sj-experience-image { height: 140px; }
+}
+
+/* Where I learned: keep the experience rows compact and let the photos read as a pair. */
+.sj-more-content:not(.sj-me-page) { padding-top: 42px; }
+.sj-more-content:not(.sj-me-page) .sj-page-heading { margin-bottom: 28px; }
+.sj-more-content:not(.sj-me-page) .sj-experience { padding: 28px 0 30px; }
+.sj-more-content:not(.sj-me-page) .sj-experience-giga,
+.sj-more-content:not(.sj-me-page) .sj-experience-kat { grid-template-columns: 92px minmax(0, 1fr) 228px; gap: 22px; }
+.sj-more-content:not(.sj-me-page) .sj-experience-images { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; max-width: 228px; margin: 7px 0 14px; }
+.sj-more-content:not(.sj-me-page) .sj-experience-image { height: 151px; }
+.sj-more-content:not(.sj-me-page) .sj-experience-image-1 { object-position: center 54%; }
+.sj-more-content:not(.sj-me-page) .sj-experience-image-2 { object-position: center 42%; }
+.sj-more-content:not(.sj-me-page) .sj-experience-giga .sj-experience-image-1 { object-position: center 47%; }
+.sj-more-content:not(.sj-me-page) .sj-experience-giga .sj-experience-image-2 { object-position: center 55%; }
+
+@media (max-width: 680px) {
+	.sj-more-content:not(.sj-me-page) { padding-top: 30px; }
+	.sj-more-content:not(.sj-me-page) .sj-page-heading { margin-bottom: 22px; }
+	.sj-more-content:not(.sj-me-page) .sj-experience { padding: 25px 0 28px; }
+	.sj-more-content:not(.sj-me-page) .sj-experience-images { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 20px; }
+	.sj-more-content:not(.sj-me-page) .sj-experience-image { height: 155px; }
+}
+
+/* Use the tall desktop rows for a fuller photo composition instead of leaving the side column empty. */
+@media (min-width: 681px) {
+	.sj-more-content:not(.sj-me-page) { max-width: 1100px; }
+	.sj-more-content:not(.sj-me-page) .sj-experience-images {
+		display: block;
+		align-self: start;
+		min-height: 430px;
+		max-width: 228px;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-images::before { inset: 8px -8px 12px; }
+	.sj-more-content:not(.sj-me-page) .sj-experience-image {
+		position: absolute;
+		width: auto;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-image-1 {
+		left: 0;
+		top: 0;
+		width: 178px;
+		height: 280px;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-image-2 {
+		right: 0;
+		top: 238px;
+		width: 137px;
+		height: 194px;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-giga .sj-experience-image-1 {
+		width: 204px;
+		height: 250px;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-giga .sj-experience-image-2 {
+		top: 218px;
+		width: 145px;
+		height: 175px;
+	}
+	.sj-more-content:not(.sj-me-page) .sj-experience-kat .sj-experience-image-1 {
+		width: 550px;
+		height: 300px;
+		top: 34px;
+	}
+}
+
+@media (max-width: 680px) {
+	.sj-more-content:not(.sj-me-page) .sj-experience-kat .sj-experience-image-1 {
+		grid-column: 1 / -1;
+		height: 125px;
+	}
 }
